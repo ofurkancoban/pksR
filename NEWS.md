@@ -1,4 +1,4 @@
-# pksR (development version)
+# pksR 0.2.0
 
 * `pks_get()` returns a new column `region_name_official`: the district name
   of the BBSR crosswalk at the boundary year of the row. `region_name` stays

@@ -5,7 +5,7 @@
 <!-- badges: start -->
 [![R-CMD-check](https://github.com/ofurkancoban/pksR/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/ofurkancoban/pksR/actions/workflows/R-CMD-check.yaml)
 [![CRAN status](https://www.r-pkg.org/badges/version/pksR)](https://CRAN.R-project.org/package=pksR)
-[![CRAN checks](https://badges.cranchecks.info/summary/pksR.svg)](https://cranchecks.info/package/pksR)
+[![CRAN checks](https://badges.cranchecks.info/summary/pksR.svg)](https://cran.r-project.org/web/checks/check_results_pksR.html)
 [![test-coverage](https://github.com/ofurkancoban/pksR/actions/workflows/test-coverage.yaml/badge.svg)](https://github.com/ofurkancoban/pksR/actions/workflows/test-coverage.yaml)
 [![Lifecycle: experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
 [![Project Status: Active](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
@@ -36,7 +36,7 @@ The BKA publishes the district tables once a year: as PDF yearbooks up to 2012 a
 
 ## Status
 
-Version 0.1.0 is on [CRAN](https://CRAN.R-project.org/package=pksR) since 21 November 2026. The first data release, [`v2026.1`](https://github.com/ofurkancoban/pksR-data/releases/tag/v2026.1) (reporting years 2003 to 2025, boundary of 2025), was published on 1 November 2026 ([doi:10.5281/zenodo.23858429](https://doi.org/10.5281/zenodo.23858429)).
+pksR is on [CRAN](https://CRAN.R-project.org/package=pksR) since 21 November 2026. The first data release, [`v2026.1`](https://github.com/ofurkancoban/pksR-data/releases/tag/v2026.1) (reporting years 2003 to 2025, boundary of 2025), was published on 1 November 2026 ([doi:10.5281/zenodo.23858429](https://doi.org/10.5281/zenodo.23858429)).
 
 ## Installation
 
