@@ -37,7 +37,7 @@ Göttingen 2016, Eisenach 2021), und Straftatenschlüssel ändern sich.
 
 ## Stand
 
-Version 0.1.0 ist seit dem 21. November 2026 auf
+pksR ist seit dem 21. November 2026 auf
 [CRAN](https://CRAN.R-project.org/package=pksR). Die erste
 Datenveröffentlichung,
 [`v2026.1`](https://github.com/ofurkancoban/pksR-data/releases/tag/v2026.1)

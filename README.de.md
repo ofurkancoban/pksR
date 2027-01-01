@@ -6,7 +6,7 @@
 [![CRAN
 status](https://www.r-pkg.org/badges/version/pksR)](https://CRAN.R-project.org/package=pksR)
 [![CRAN
-checks](https://badges.cranchecks.info/summary/pksR.svg)](https://cranchecks.info/package/pksR)
+checks](https://badges.cranchecks.info/summary/pksR.svg)](https://cran.r-project.org/web/checks/check_results_pksR.html)
 [![test-coverage](https://github.com/ofurkancoban/pksR/actions/workflows/test-coverage.yaml/badge.svg)](https://github.com/ofurkancoban/pksR/actions/workflows/test-coverage.yaml)
 [![Lifecycle:
 experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
@@ -66,7 +66,7 @@ Göttingen 2016, Eisenach 2021), und Straftatenschlüssel ändern sich.
 
 ## Stand
 
-Version 0.1.0 ist seit dem 21. November 2026 auf
+pksR ist seit dem 21. November 2026 auf
 [CRAN](https://CRAN.R-project.org/package=pksR). Die erste
 Datenveröffentlichung,
 [`v2026.1`](https://github.com/ofurkancoban/pksR-data/releases/tag/v2026.1)

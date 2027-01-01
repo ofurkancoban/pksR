@@ -10,15 +10,15 @@
 Source:
 [`inst/CITATION`](https://github.com/ofurkancoban/pksR/blob/main/inst/CITATION)
 
-Çoban, Ö. F. (2026). pksR: District-Level German Police Crime
-Statistics. R package version 0.1.0.9000.
+Çoban, Ö. F. (2027). pksR: District-Level German Police Crime
+Statistics. R package version 0.2.0.
 https://github.com/ofurkancoban/pksR. Cite the data release and the
 sources with pksR::pks_cite().
 
     @Manual{,
       title = {pksR: District-Level German Police Crime Statistics},
       author = {Ömer Furkan Çoban},
-      year = {2026},
-      note = {R package version 0.1.0.9000},
+      year = {2027},
+      note = {R package version 0.2.0},
       url = {https://github.com/ofurkancoban/pksR},
     }

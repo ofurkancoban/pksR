@@ -1,6 +1,6 @@
 # Changelog
 
-## pksR (development version)
+## pksR 0.2.0
 
 - [`pks_get()`](https://ofurkancoban.github.io/pksR/de/reference/pks_get.md)
   returns a new column `region_name_official`: the district name of the
